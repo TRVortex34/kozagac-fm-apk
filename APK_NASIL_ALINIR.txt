@@ -1,0 +1,26 @@
+KOZAGAC FM - ANDROID APK DERLEME REHBERI (UCRETSIZ & ANDROID STUDIO GEREKTIRMEZ)
+
+Bu paket, telefonlarda ekran kapaliyken bile arka planda kesintisiz calisan
+resmi Kozagac FM Android uygulamasinin tum kaynak kodlarini ve otomatik APK
+derleyiciyi icerir.
+
+ADIM 1 - SUNUCU LINKINI AYARLA (ISTEGE BAGLI):
+- "app/src/main/java/com/kozagacfm/app/MainActivity.kt" dosyasinda
+  "defaultServerUrl" satirina kendi Render.com linkini yazabilirsin.
+- Yazmasan bile APK'yi telefona kurdugunda sol alttaki ayar (disli)
+  simgesinden sunucu adresini aninda degistirebilirsin.
+
+ADIM 2 - 2 DAKIKADA HAZIR .APK INDIRME (GITHUB ACTIONS):
+1. GitHub'da yeni bir repo ac (ornegin: kozagac-fm-apk).
+2. Bu ZIP icindeki tum dosya ve klasorleri (ozellikle .github klasoru dahil)
+   o repoya yukle.
+3. Reponun ust menusunden "Actions" sekmesine tikla.
+4. "Kozagac FM APK Derle" islemi yaklasik 2 dakikada yesil tik olacak.
+5. Islemin icine gir, en alttaki "Artifacts" bolumunden "KozagacFM-APK"
+   dosyasina tikla -> icindeki "app-debug.apk" telefonuna kurulmaya hazir!
+
+UYGULAMA OZELLIKLERI:
+- Ekran kilitlense de radyo yayini kesilmez (Foreground Media Service).
+- Geri tusuna basinca yayini kapatmaz, arka plana alir.
+- Telefondan Yonetim Paneli (1507) ile sarki/logo yukleme destekler.
+- Kozagac FM resmi uygulama ikonu ile kurulur.
